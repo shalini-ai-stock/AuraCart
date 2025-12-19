@@ -1,0 +1,8 @@
+{
+  "name": "AuraCart AI",
+  "description": "An intelligent, AI-powered personal shopper and style consultant that helps you discover, visualize, and organize your shopping journey using Gemini's advanced reasoning and image generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
